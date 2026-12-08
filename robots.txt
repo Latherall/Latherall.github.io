@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://roadsiderefinish.co.uk/sitemap.xml
